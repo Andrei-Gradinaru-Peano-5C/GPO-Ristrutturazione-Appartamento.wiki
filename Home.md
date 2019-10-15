@@ -1,3 +1,4 @@
 Ormai ho iniziato a lavorare, ho un redditto mesile fisso, e mi sento pronto per adare a vivere da solo. Purtroppo il mio nuovo appartamento non e in buone condizioni e per questo ho bisogno di ristrutturare il mio nuovo apparatamento.
 
-Il Documento <a href="">Project Charter</a> è il documento che ufficializza formalmente l'avvio del progetto e ne dà comunicazione all'organizzazione aziendale. Contiene tutte le informazioni riguardanti i costi, i permessi, il personale ed le persone/aziende coinvolte nel progetto. 
+Il Documento <a href="https://github.com/Andrei-Gradinaru-Peano-5C/GPO-Ristrutturazione-Appartamento/wiki/Project-Charter">Project Charter</a> 
+è il documento che ufficializza formalmente l'avvio del progetto e ne dà comunicazione all'organizzazione aziendale. Contiene tutte le informazioni riguardanti i costi, i permessi, il personale ed le persone/aziende coinvolte nel progetto. 
