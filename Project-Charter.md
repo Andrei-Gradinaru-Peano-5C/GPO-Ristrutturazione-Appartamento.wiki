@@ -25,3 +25,17 @@
    * <b><i>A</i></b>ttendibile: The goal should be realistic, based on available resources and existing constraints.
    * <b><i>R</i></b>ealistico: The goal should align with other business objectives to be considered worthwhile.
    * <b><i>T</i></b>emporizzabile: The goal must have a deadline or defined end.
+
+<p>Lista degli obbiettivi</p>
+<p>1. OpenSpace Cucina e Soggiorno<br>
+2. Una Camera da letto mattrimoniale ed Una Camera da letto singola<br>
+3. Camera da letto singola un letto, un armadio ed una scrivania<br>
+4. Camera da letto mattrimoniale con un armadio doppio, due comidini spaziosa<br>
+5. Entrata con scarpiera<br>
+6. Impianto Domotico (elletrodomestici collegati in rete ed taparelle automatiche)<br>
+7. Bagno con Doccia<br>
+8. Cucina con bancone (tipo mini bar)<br></p>
+
+***
+
+<h2>Stakeholder's (Attori del progetto)</h2>
