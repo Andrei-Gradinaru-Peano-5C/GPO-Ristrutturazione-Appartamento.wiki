@@ -39,3 +39,26 @@
 ***
 
 <h2>Stakeholder's (Attori del progetto)</h2>
+
+<p>Gli stakeholder's sono tutti coloro che in qualche modo vengono coinvolti nel'ambito del progetto. Serve anche per dividere/conoscere le responsabilita degli interessati.</p>
+
+   * <b>Cliente</b> : Andrei Gradinaru (Io)
+   * <b>Project Manager</b> : Andrei Gradinaru (Io)
+   * <b>Architetto</b> : Mario Rossi
+   * <b>Azienda Edile</b> : Edilizia Acrobatica
+   * <b>Fornitori</b> : Ikea, Brico, Euronix
+   * <b>Finanzieri</b> : Famiglia, Banca UniCredit
+   * <b>Comune</b> : Citta di Torino
+   * <b>Disturbati</b> : Vicini
+
+***
+
+<h2>Ambito del Progetto</h2>
+
+<p>L'ambito del progetto definisce in breve tutto il progetto, dagli obbietivi ai ruoli (tramite <b>WBS</b>, Work Breakdown Structure). Questo e' utile per enfatizzare e dichiarare nero su bianco gli <b>obbiettivi</b> del progetto in modo che <b>siano chiari a chiunque</b> legga il documento, e quindi in primis, agli attori del progetto.</p>
+
+   1. Ristrutturare Appartamento in Stile Moderno
+   2. Installare Impianto Domotico
+   3. Da Completare entro 2 mesi dall'inizio dei lavori
+
+<p>La <b>Work Breakdown Structure</b>, e uno schema in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.</p>
