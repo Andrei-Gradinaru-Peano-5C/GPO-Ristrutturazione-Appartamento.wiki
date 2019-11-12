@@ -62,3 +62,54 @@
    3. Da Completare entro 2 mesi dall'inizio dei lavori
 
 <p>La <b>Work Breakdown Structure</b>, e uno schema in cui il progetto viene suddiviso in sottoprogetti e i sottoprogetti in sotto-sottoprogetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.</p>
+
+![](https://github.com/Andrei-Gradinaru-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/wbs.png)
+
+***
+
+<h2>Piano Temporale del progetto</h2>
+
+<p>Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo passo grazie alle task e alle milestones.</p>
+
+![](https://github.com/Andrei-Gradinaru-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/gant.png)
+
+<h2>Analisi dei Rischi</h2>
+
+<p>Con il passare del tempo potrei accorgermi di non aver pensato subito a tutto e quindi sia i costi e i tempi potrebbero salire maggiormente, solitamente rimediare un errore costa 10 volte tanto piutosto che investire nella progettazione.</p>
+
+* L'Architetto o l'Azienda Edile potrebbero avere dei mal'intesti(imprevisti) e quindi si allungherebbero i tempi di realizzazione del progetto, e sopratutto i costi.
+
+<p>Quindi, la comunicazione e importantissima in quanto, per piccole incomprensioni i costi possono lievitare notevolmente. Per evitare questo tutto gli <b>stackholders</b> devono poter <b>comunicare chiaramente</b> tra loro.</p>
+
+***
+
+<h2>Piano Dei Costi</h2>
+
+<p>I <b>costi stimati per ciascuna attività</b>, come la spesa per l'arredamento. Bisogna inoltre ricordare che una parte del patrimonio disponibile <b>deve essere destinata a una RISERVA</b>, in caso ci siano incidenti o costi non considerati.
+
+Questo punto non deve essere sottovalutato, in quanto per un errore in questa parte potrebbe risentirne tutto il progetto; la stima dei costi va effettuata dopo aver condotto ricerche sui costi della manodopera e delle eventuali caratteristiche del progetto.</p>
+
+* Consultando vari<b> architetti</b>, posso stimare che il costo stimato sia intorno ai <b>1'250€</b>;
+* Attraverso ricerche, ho appreso che la <b>rimodernazione di interni</b> ha un costo medio di <b>750€</b>;
+* Chiedendo un preventivo all'azienda edile Centinal S.a.s, il <b>costo medio di una ristrutturazione è 20€ al metro quadro</b>,
+* e per l'installazione di un <b>impianto domotico</b> dovrei spendere <b>dai 2'000€ ai 7'000€</b>;
+* Oltretutto, necessito di uno <b>studio con caratteristiche specifiche</b>, che mi porterebbe a una spesa stimata di <b>2'500€</b>;
+* La creazione di un bagno e di una camera da letto in piu, dovrebbe costare mediamente intorno ai <b>9'500€</b>;
+
+<i>Il fondo di <b>riserva</b> destinato agli incidenti e a spese impreviste avrà un saldo iniziale di <b>5'000€</b></i>.
+
+In totale, <b>le spese stimate saranno di 30'000€</b>.
+
+***
+
+<h2>Verifica Avanzamento dei Lavori</h2>
+
+<p>Infine, come illustrato precedentemente nel Grafico di Gantt, per garantire il corretto andamento del progetto si devono identificare delle Milestones.</p>
+
+* Proposte all'Architetto
+* Scelta del Progetto
+* Richiesta permessi comunali e condominiali
+* Acquisto mobili/Elletrodomestici
+* Acquisto Accessori/Arredabili
+* Installazione Pavimento e Parquet
+* Installazione Elletrodomestici
